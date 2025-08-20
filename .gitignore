@@ -1,0 +1,13 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+
+# Environment variables
+.env
+
+# Local configuration files
+config/watchlist.yaml
+instruments.json
