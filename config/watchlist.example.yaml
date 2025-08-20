@@ -1,0 +1,5 @@
+symbols:
+  - RELIANCE
+  - TCS
+stream_mode: LTP
+min_alert_interval_sec: 300
